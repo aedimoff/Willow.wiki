@@ -18,17 +18,17 @@
    - ***bonus*** map pins change color after they have been clicked
 
 ### 4. Create/Destroy a listing (08/06/2021, 3 days)
- - user can fill out a form to post a listing
- - user can view their created listings
- - user can delete one of their own listings (cannot delete someone else's)
- - **bonus** user can edit their listing. 
+ - User can fill out a form to post a listing
+ - User can view their created listings
+ - User can delete their own listing
+ - User can edit their own listing
 
 ### 5. Save List (10/06/2021, 2 days)
    - Users can favourite properties to save listings to Save List
    - User can view their saves by clicking: user icon > saved homes.
 
-### 6. Production README (11/06/2021)
-### 7. Hosting on Heroku (11/06/2021)
+### 6. Production README (11/06/2021, 0.5 days)
+### 7. Hosting on Heroku (11/06/2021, 0.5 days)
 
 
 
