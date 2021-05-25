@@ -17,7 +17,7 @@
    - ***bonus*** hovering over map pin shows listing preview thumbnail
    - ***bonus*** map pins change color after they have been clicked
 
-### 4. Create/Destroy a listing (08/06/2021, 3 days)
+### 4. Create/Destroy Listings (08/06/2021, 3 days)
  - User can fill out a form to post a listing
  - User can view their created listings
  - User can delete their own listing
