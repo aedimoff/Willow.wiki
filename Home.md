@@ -3,7 +3,7 @@ Welcome to the Willow wiki!
 # Willow Proposal
 
 - [MVP List](https://github.com/aedimoff/Willow/wiki/MVP-List)
-- Schema
+- [Schema](https://github.com/aedimoff/Willow/wiki/Schema)
 - Sample State
 - Frontend Routes and Components
 - Backend Routes
