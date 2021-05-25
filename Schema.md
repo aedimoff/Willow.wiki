@@ -15,6 +15,7 @@
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | address       | string        | not null                |
+| city          | string        | not null 
 | price         | integer       | not null              |
 |user_id        | integer       | not null, indexed, foreign key|
 * `user_id` references `users` 
