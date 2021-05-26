@@ -1,6 +1,6 @@
-### `Users`
+### `users`
 
-| Column Name   | Data Type     | Details               |
+| Column Name.  |   Data Type   |   Details          |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | email         | string        | nut null, indexed, unique |
@@ -8,7 +8,7 @@
 | session_token | string        | nut null, indexed, unique  |
 * index on `[:email, :session_token], unique: true`
 
-### `Listings`
+### `listings`
 
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
@@ -23,7 +23,7 @@
 * `seller_id` references `users` 
 
 
-### `Saves`
+### `saves`
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
