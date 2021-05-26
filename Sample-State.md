@@ -15,7 +15,7 @@
             7: {
                 id: 7,
                 address: '95 Juneau Circle',
-                zip: '80466',
+                zip code: '80466',
                 city: 'Nederland Colorado',
                 price: '$569,000',
                 description: 'A very cozy home',
@@ -25,7 +25,7 @@
             9: {
                 id: 9,
                 address: '25 Sharon Street',
-                zip: '94114',
+                zip code: '94114',
                 city: 'San Francisco California',
                 price: '$2,399,000',
                 description: 'A quaint place to rest in the heart of the city',
