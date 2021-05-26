@@ -1,6 +1,6 @@
 ### `users`
 
-| column name   |   Data Type   |   Details          |
+| column_name   |   data_type   |   details          |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | email         | string        | nut null, indexed, unique |
@@ -10,7 +10,7 @@
 
 ### `listings`
 
-| Column Name   | Data Type     | Details               |
+| column_name   | data_type     | details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | address       | string        | not null              |
@@ -24,7 +24,7 @@
 
 
 ### `saves`
-| Column Name   | Data Type     | Details               |
+| column_name   | data_type     | details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 |saver_id        | integer       | not null, indexed, foreign key|
