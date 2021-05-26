@@ -1,6 +1,6 @@
 ### `users`
 
-| `column_name` |  `data_type`  |   `details`         |
+| `column_name` |  `data_type` |   `details`         |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | email         | string        | nut null, indexed, unique |
