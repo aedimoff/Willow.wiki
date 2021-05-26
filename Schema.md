@@ -17,8 +17,8 @@
 | city          | string        | not null 
 | price         | integer       | not null              |
 | description   | text          | not null              |
-|status         | string        | not null, in: [:for sale, :pending, :sold] |
-|user_id        | integer       | not null, indexed, foreign key|
+| status         | string        | not null, in: [:for sale, :pending, :sold] |
+| seller_id        | integer       | not null, indexed, foreign key|
 * `user_id` references `users` 
 
 
