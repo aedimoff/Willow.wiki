@@ -6,7 +6,7 @@
 | email         | string        | nut null, indexed, unique |
 |password_digest| string        | not null
 | session_token | string        | nut null, indexed, unique  |
-* index on `[:username, :email, :session_token], unique: true`
+* index on `[:email, :session_token], unique: true`
 
 ### `Listings`
 
