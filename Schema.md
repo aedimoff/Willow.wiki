@@ -1,6 +1,6 @@
 ### `users`
 
-| Column Name.  |   Data Type   |   Details          |
+| column name   |   Data Type   |   Details          |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
 | email         | string        | nut null, indexed, unique |
