@@ -13,7 +13,8 @@
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
-| address       | string        | not null                |
+| address       | string        | not null              |
+| zip code      | string        | not null, indexed     |
 | city          | string        | not null 
 | price         | integer       | not null              |
 | description   | text          | not null              |
