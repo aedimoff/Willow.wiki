@@ -3,8 +3,6 @@
 | Column Name   | Data Type     | Details               |
 | ------------- | ------------- | --------------------- |
 | id            | integer       | not null, primary key |
-| first_name    | string        | not null, indexed, unique |
-| last_name     | string        | not null, indexed, unique |
 | email         | string        | nut null, indexed, unique |
 |password_digest| string        | not null
 | session_token | string        | nut null, indexed, unique  |
