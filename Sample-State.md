@@ -1,4 +1,4 @@
-{
+'{
     entities: {
         users: {
             1: {
@@ -49,4 +49,4 @@
         login: ["Incorrect email or password"]
     },
     session: { currentUserId: 16 }
-}
+}'
