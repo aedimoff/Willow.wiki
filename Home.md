@@ -6,4 +6,4 @@ Welcome to the Willow wiki!
 - [Schema](https://github.com/aedimoff/Willow/wiki/Schema)
 - [Sample State](https://github.com/aedimoff/Willow/wiki/Sample-State)
 - Frontend Routes and Components
-- Backend Routes
+- [Backend Routes](https://github.com/aedimoff/Willow/wiki/Backend-Routes)
